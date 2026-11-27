@@ -1,0 +1,104 @@
+---
+import config from '../../config/config.json';
+import menu from '../../config/menu.json';
+import social from '../../config/social.json';
+import SocialIcon from '../common/SocialIcon.astro';
+import { resolveHref } from '../../lib/strapi';
+import { isCurrent } from '../../lib/utils';
+
+const path = Astro.url.pathname;
+const columns = await Promise.all(
+  menu.footer.columns.map((col) =>
+    Promise.all(col.map(async (link) => ({ ...link, href: await resolveHref(link.href) }))),
+  ),
+);
+const current = (href: string) => isCurrent(href, path);
+const currentAttrs = (href: string) => (current(href) ? { 'aria-current': 'page' as const } : {});
+---
+
+<section class="section-footer">
+  <div class="footer-bg-color">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="footer-wrapper">
+        <div class="footer-top-content">
+          <a
+            id="w-node-_7ba6734b-b5fb-5d8b-09c2-527ff0339426-f0339421"
+            href="/"
+            {...currentAttrs('/')}
+            class:list={['footer-logo-wrap w-inline-block', { 'w--current': current('/') }]}
+          >
+            <img loading="lazy" src="/images/Footer-Brand-Logo.svg" alt="Footer Logo" class="footer-logo" />
+          </a>
+          <div class="footer-social-wrapper">
+            <div class="footer-social-wrap">
+              <div class="body-text">{social.title}</div>
+              <div class="footer-social-block">
+                {social.links.map((link) => (
+                  <a href={link.href} target="_blank" aria-label={link.label} class="footer-social-link w-inline-block">
+                    <div class="footer-social-icon w-embed">
+                      <SocialIcon name={link.name} />
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+          {columns.map((col) => (
+            <div class="footer-page-wrapper">
+              <div class="footer-page-block">
+                {col.map((link) => (
+                  <a
+                    href={link.href}
+                    {...currentAttrs(link.href)}
+                    class:list={['page-link', { 'w--current': current(link.href) }]}
+                  >
+                    {link.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+        <div class="footer-bottom-wrap">
+          <div class="footer-image-wrap">
+            <img
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px"
+              srcset="/images/e831ec87c6790c13d255e75aa76aa1ca_Footer-Image-p-500.webp 500w, /images/e831ec87c6790c13d255e75aa76aa1ca_Footer-Image-p-800.webp 800w, /images/e831ec87c6790c13d255e75aa76aa1ca_Footer-Image-p-1080.webp 1080w, /images/Footer-Image.webp 1208w"
+              alt="Footer Image"
+              src="/images/Footer-Image.webp"
+              loading="lazy"
+              class="footer-image"
+            />
+          </div>
+          <div class="footer-utility-page-wrap">
+            {menu.footer.utility.map((link) => (
+              <a
+                href={link.href}
+                {...currentAttrs(link.href)}
+                class:list={['utility-page-link', { 'w--current': current(link.href) }]}
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+          <div class="footer-copyright-text-wrapper">
+            <div class="footer-copyright-text-wrap">
+              <p class="footer-copyright-text">{`${config.footer.copyright} \u00a0`}</p>
+              <a href={config.footer.developer.href} target="_blank" class="footer-bottom-link">
+                {config.footer.developer.label}
+              </a>
+            </div>
+            <div class="footer-copyright-text-wrap">
+              <p class="footer-copyright-text">{'Powered by \u00a0'}</p>
+              <a
+                href={config.footer.poweredBy.href}
+                target="_blank"
+                class="footer-bottom-link"
+              >{` ${config.footer.poweredBy.label}`}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

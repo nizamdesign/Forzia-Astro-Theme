@@ -1,0 +1,69 @@
+---
+/** Featured post on the Blog page (the newest post). */
+import type { BlogPost } from '../../types/strapi';
+import { imageAttrs } from '../../lib/media';
+import { blogPostUrl } from '../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const href = blogPostUrl(post.slug);
+const image = imageAttrs(post.thumbnail);
+---
+
+<div role="listitem" class="featured-blog-collection-item w-dyn-item">
+  <div class="featured-blog-grid">
+    <div class="featured-header-block">
+      <div list-scroll="" class="section-header-block flex-virtical-left">
+        <div class="section-subtitle-block">
+          <div data-wf--section-subtitle-block--variant="base" class="section-subtitle-block">
+            <div class="section-subtitle-point"></div>
+            <div class="section-subtitle-text">Featured blog</div>
+          </div>
+        </div>
+        <div class="featured-blog-header featured-blog-gap text-align-left">
+          <a href={href} class="featured-blog-title-wrapper w-inline-block">
+            <h2 heading-title-2="" class="blog-header-two">
+              {post.title}
+            </h2>
+          </a>
+          <div class="section-summery-block is-gap">
+            <p class:list={['section-summery', { 'w-dyn-bind-empty': !post.summary }]}>{post.summary}</p>
+          </div>
+        </div>
+        <a href={href} class="featured-link w-inline-block">
+          <div>Learn more</div>
+          <div class="featured-link-arrow w-embed">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M20 11.9998H4"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+              <path
+                d="M15.0001 17C15.0001 17 20 13.3176 20 12C20 10.6824 15 7 15 7"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
+          </div>
+        </a>
+      </div>
+    </div>
+    <a page-scroll-2="" href={href} class="featured-blog-image-block w-inline-block">
+      <img
+        src={image.src}
+        loading="lazy"
+        alt={post.thumbnail?.alternativeText || 'Featured Blog Image'}
+        sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px"
+        srcset={image.srcset}
+        class="featured-blog-image image-hover-scale"
+      />
+    </a>
+  </div>
+</div>

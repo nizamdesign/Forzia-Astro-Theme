@@ -1,0 +1,173 @@
+---
+import menu from '../../config/menu.json';
+import { resolveHref } from '../../lib/strapi';
+import { isCurrent } from '../../lib/utils';
+
+interface Props {
+  variant?: 'v1' | 'v2';
+}
+
+interface MenuLink {
+  label: string;
+  href: string;
+}
+
+const { variant = 'v1' } = Astro.props;
+const path = Astro.url.pathname;
+const isV2 = variant === 'v2';
+// Webflow component variant id for the "v2" header (styles target this class).
+const v2Class = isV2 ? 'w-variant-83793d96-945e-d77d-5de4-79fff5e3569e' : '';
+
+const resolve = async (link: MenuLink) => ({ ...link, href: await resolveHref(link.href) });
+const items = await Promise.all(
+  menu.main.map(async (item) => {
+    if (item.type === 'dropdown') return { ...item, items: await Promise.all(item.items!.map(resolve)) };
+    if (item.type === 'mega')
+      return {
+        ...item,
+        columns: await Promise.all(
+          item.columns!.map(async (col) => ({
+            ...col,
+            groups: await Promise.all(col.groups.map((group) => Promise.all(group.map(resolve)))),
+          })),
+        ),
+      };
+    return item;
+  }),
+);
+const current = (href: string) => isCurrent(href, path);
+const currentAttrs = (href: string) => (current(href) ? { 'aria-current': 'page' as const } : {});
+---
+
+<section
+  page-load-0=""
+  data-wf--header--variant={variant}
+  data-wf-component-id="f633139b-7413-8222-7adf-fa0fca984626"
+  data-wf-variant-state={isV2 ? '83793d96-945e-d77d-5de4-79fff5e3569e' : 'base'}
+  class="headier"
+>
+  <div
+    data-animation="default"
+    data-collapse="medium"
+    data-duration="400"
+    data-easing="ease"
+    data-easing2="ease"
+    role="banner"
+    class="navbar w-nav"
+  >
+    <div class="container-main w-container">
+      <div class="navigation-wrapper">
+        <a href="/" {...currentAttrs('/')} class:list={['nav-brand-logo w-nav-brand', { 'w--current': current('/') }]}>
+          <img src="/images/Nav-Brand-Logo.svg" loading="lazy" alt="Brand Logo" class="brand-logo is-02" />
+          <img src="/images/Nav-Logo.svg" loading="lazy" alt="Brand Logo" class:list={['brand-logo is-01', v2Class]} />
+        </a>
+        <nav role="navigation" class="navigation-wrap w-nav-menu">
+          <div class="navigation-link-wrap">
+            {items.map((item) =>
+              item.type === 'link' ? (
+                <a
+                  href={item.href}
+                  {...currentAttrs(item.href!)}
+                  class:list={['nav-link w-inline-block', { 'w--current': current(item.href!) }]}
+                >
+                  <div class="nav-link-inner">
+                    <div class="nav-text-inner">
+                      <div class="nav-link-text">{item.label}</div>
+                      <div class="nav-link-text is-absolute">{item.label}</div>
+                    </div>
+                  </div>
+                </a>
+              ) : (
+                <div data-hover="true" data-delay="200" class="navigation-dropdown w-dropdown">
+                  <div class="navigation-dropdown-togol w-dropdown-toggle">
+                    <div class="dropdown-text-block">
+                      <div class="nav-link-text">{item.label}</div>
+                      <div class="nav-link-text is-absolute">{item.label}</div>
+                    </div>
+                    <div class="navigation-arrow-icon w-embed">
+                      <svg width="16" height="10" viewBox="0 0 14 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008"
+                          stroke="currentColor"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                    </div>
+                  </div>
+                  {item.type === 'dropdown' ? (
+                    <nav class="dropdown-list is-width w-dropdown-list">
+                      <div class="nav-dropdown-block is-width">
+                        <div class="nav-dropdown-wrap">
+                          <div class="nav-dropdown-item">
+                            {item.items!.map((link) => (
+                              <a
+                                href={link.href}
+                                {...currentAttrs(link.href)}
+                                class:list={['dropdown-nav-link', { 'w--current': current(link.href) }]}
+                              >
+                                {link.label}
+                              </a>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    </nav>
+                  ) : (
+                    <nav class="dropdown-list w-dropdown-list">
+                      <div class="nav-dropdown-block">
+                        <div class="nav-dropdown-wrap">
+                          <div class="nav-dropdown-content">
+                            {item.columns!.map((col) => (
+                              <div class="nav-dropdown-item">
+                                <div class="text-small">{col.title}</div>
+                                {col.groups.map((group) => (
+                                  <div class="nav-dropdown-links">
+                                    {group.map((link) => (
+                                      <a
+                                        href={link.href}
+                                        {...currentAttrs(link.href)}
+                                        class:list={['dropdown-nav-link', { 'w--current': current(link.href) }]}
+                                      >
+                                        {link.label}
+                                      </a>
+                                    ))}
+                                  </div>
+                                ))}
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    </nav>
+                  )}
+                </div>
+              ),
+            )}
+          </div>
+          <a
+            href={menu.button.href}
+            {...currentAttrs(menu.button.href)}
+            class:list={['nav-button w-inline-block', { 'w--current': current(menu.button.href) }]}
+          >
+            <div class="nav-button-inner">
+              <div class="nav-button-text">
+                <div class="body-text is-01">{menu.button.label}</div>
+                <div class="body-text is-02">{menu.button.label}</div>
+              </div>
+            </div>
+          </a>
+        </nav>
+        <div class:list={['nav-menu-button', v2Class, 'w-nav-button']}>
+          <div class:list={['nav-menu', v2Class, 'w-embed']}>
+            <svg width="100%" height="100%" viewBox="0 0 39 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 1.53516H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M2 14.5H37" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M2 27.4609H30.5185" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

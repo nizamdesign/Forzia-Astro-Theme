@@ -1,0 +1,75 @@
+---
+// instruction page: section-licenses section.
+---
+
+<section class="section-licenses">
+  <div class="section-gap is-licence">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="license-contant-wrapper">
+        <pre contenteditable="false" class="code-block w-code-block" style="display:block;overflow-x:auto;background:#2b2b2b;color:#f8f8f2;padding:0.5em"><code class="language-javascript" style="white-space:pre-wrap"><span><span>
+</span></span><span>&lt;script&gt;
+</span><span><span></span><span style="color:#f5ab35">document</span><span>.addEventListener(</span><span style="color:#abe338">&quot;DOMContentLoaded&quot;</span><span>, </span><span class="hljs-function" style="color:#dcc6e0">function</span><span class="hljs-function"> (</span><span class="hljs-function">) </span><span>&#123;
+</span></span><span><span>  </span><span style="color:#d4d0ab">// Wait for GSAP &amp; plugins (Webflow loads them async)</span><span>
+</span></span><span><span>  </span><span class="hljs-function" style="color:#dcc6e0">function</span><span class="hljs-function"> </span><span class="hljs-function" style="color:#00e0e0">initTitleAnimation</span><span class="hljs-function">(</span><span class="hljs-function">) </span><span>&#123;
+</span></span><span><span>    </span><span style="color:#dcc6e0">if</span><span> (</span><span style="color:#dcc6e0">typeof</span><span> gsap === </span><span style="color:#abe338">&quot;undefined&quot;</span><span> || </span><span style="color:#dcc6e0">typeof</span><span> SplitText === </span><span style="color:#abe338">&quot;undefined&quot;</span><span> || </span><span style="color:#dcc6e0">typeof</span><span> ScrollTrigger === </span><span style="color:#abe338">&quot;undefined&quot;</span><span>) &#123;
+</span></span><span><span>      </span><span style="color:#f5ab35">setTimeout</span><span>(initTitleAnimation, </span><span style="color:#f5ab35">100</span><span>);
+</span></span><span><span>      </span><span style="color:#dcc6e0">return</span><span>;
+</span></span><span>    &#125;
+</span><span>
+</span><span>    gsap.registerPlugin(ScrollTrigger, SplitText);
+</span><span>
+</span><span><span>    </span><span style="color:#f5ab35">document</span><span>.fonts.ready.then(</span><span class="hljs-function" style="color:#dcc6e0">function</span><span class="hljs-function"> (</span><span class="hljs-function">) </span><span>&#123;
+</span></span><span><span>      </span><span style="color:#f5ab35">document</span><span>.querySelectorAll(</span><span style="color:#abe338">&quot;.title-animation&quot;</span><span>).forEach(</span><span class="hljs-function">(</span><span class="hljs-function" style="color:#f5ab35">el</span><span class="hljs-function">) =&gt;</span><span> &#123;
+</span></span><span>
+</span><span><span>        </span><span style="color:#d4d0ab">// Prevent layout shift / shaking</span><span>
+</span></span><span><span>        el.style.willChange = </span><span style="color:#abe338">&quot;transform&quot;</span><span>;
+</span></span><span>
+</span><span><span>        </span><span style="color:#dcc6e0">const</span><span> split = </span><span style="color:#dcc6e0">new</span><span> SplitText(el, &#123;
+</span></span><span><span>          </span><span class="hljs-attr">type</span><span>: </span><span style="color:#abe338">&quot;lines, words, chars&quot;</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">linesClass</span><span>: </span><span style="color:#abe338">&quot;line&quot;</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">wordsClass</span><span>: </span><span style="color:#abe338">&quot;word&quot;</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">charsClass</span><span>: </span><span style="color:#abe338">&quot;char&quot;</span><span>
+</span></span><span>        &#125;);
+</span><span>
+</span><span><span>        </span><span style="color:#d4d0ab">// Lines overflow hidden to clip chars animating in</span><span>
+</span></span><span>        gsap.set(split.lines, &#123;
+</span><span><span>          </span><span class="hljs-attr">overflow</span><span>: </span><span style="color:#abe338">&quot;hidden&quot;</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">display</span><span>: </span><span style="color:#abe338">&quot;block&quot;</span><span>
+</span></span><span>        &#125;);
+</span><span>
+</span><span><span>        </span><span style="color:#d4d0ab">// Chars start below, invisible</span><span>
+</span></span><span>        gsap.set(split.chars, &#123;
+</span><span><span>          </span><span class="hljs-attr">yPercent</span><span>: </span><span style="color:#f5ab35">110</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">opacity</span><span>: </span><span style="color:#f5ab35">0</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">force3D</span><span>: </span><span style="color:#f5ab35">true</span><span>,
+</span></span><span><span>          </span><span class="hljs-attr">backfaceVisibility</span><span>: </span><span style="color:#abe338">&quot;hidden&quot;</span><span>
+</span></span><span>        &#125;);
+</span><span>
+</span><span><span>        split.lines.forEach(</span><span class="hljs-function">(</span><span class="hljs-function" style="color:#f5ab35">line, index</span><span class="hljs-function">) =&gt;</span><span> &#123;
+</span></span><span><span>          gsap.to(line.querySelectorAll(</span><span style="color:#abe338">&quot;.char&quot;</span><span>), &#123;
+</span></span><span><span>            </span><span class="hljs-attr">scrollTrigger</span><span>: &#123;
+</span></span><span><span>              </span><span class="hljs-attr">trigger</span><span>: el,
+</span></span><span><span>              </span><span class="hljs-attr">start</span><span>: </span><span style="color:#abe338">&quot;top 80%&quot;</span><span>,
+</span></span><span><span>              </span><span class="hljs-attr">once</span><span>: </span><span style="color:#f5ab35">true</span><span>
+</span></span><span>            &#125;,
+</span><span><span>            </span><span class="hljs-attr">yPercent</span><span>: </span><span style="color:#f5ab35">0</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">opacity</span><span>: </span><span style="color:#f5ab35">1</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">duration</span><span>: </span><span style="color:#f5ab35">0.55</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">ease</span><span>: </span><span style="color:#abe338">&quot;power3.out&quot;</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">stagger</span><span>: &#123; </span><span class="hljs-attr">each</span><span>: </span><span style="color:#f5ab35">0.04</span><span>, </span><span class="hljs-attr">from</span><span>: </span><span style="color:#abe338">&quot;start&quot;</span><span> &#125;,
+</span></span><span><span>            </span><span class="hljs-attr">delay</span><span>: index * </span><span style="color:#f5ab35">0.25</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">force3D</span><span>: </span><span style="color:#f5ab35">true</span><span>,
+</span></span><span><span>            </span><span class="hljs-attr">clearProps</span><span>: </span><span style="color:#abe338">&quot;willChange&quot;</span><span> </span><span style="color:#d4d0ab">// clean up after animation</span><span>
+</span></span><span>          &#125;);
+</span><span>        &#125;);
+</span><span>      &#125;);
+</span><span>    &#125;);
+</span><span>  &#125;
+</span><span>
+</span><span>  initTitleAnimation();
+</span><span>&#125;);
+</span><span>&lt;/script&gt;</span></code></pre>
+      </div>
+    </div>
+  </div>
+</section>

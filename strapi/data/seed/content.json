@@ -1,0 +1,2676 @@
+{
+  "_comment": "Demo content for the Forzia theme. Items are listed oldest first; the site shows the newest first.",
+  "services": [
+    {
+      "title": "Business Strategy & Planning",
+      "slug": "business-strategy-planning",
+      "summary": "Define a clear roadmap, align teams, and make smarter long-term decisions.",
+      "icon": "Service-Icon-4.svg",
+      "thumbnail": "Service-Image-6.webp",
+      "banner": "Service-Large-Image-6.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leadership & Advisory Support",
+      "slug": "leadership-advisory-support",
+      "summary": "Strategic guidance for founders, executives, and leadership teams.",
+      "icon": "Service-Icon-4.svg",
+      "thumbnail": "Service-Image-5.webp",
+      "banner": "Service-Large-Image-5.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leadership & Advisory Support",
+      "slug": "leadership-advisory-support-2",
+      "summary": "Strategic guidance for founders, executives, and leadership teams.",
+      "icon": "Service-Icon-4.svg",
+      "thumbnail": "Service-Image-4.webp",
+      "banner": "Service-Large-Image-4.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Growth & Market Expansion",
+      "slug": "growth-market-expansion",
+      "summary": "Identify opportunities, refine positioning, and scale sustainably.",
+      "icon": "Service-Icon-3.svg",
+      "thumbnail": "Service-Image-3.webp",
+      "banner": "Service-Large-Image-3.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Operational Optimization",
+      "slug": "operational-optimization",
+      "summary": "Streamline processes, reduce inefficiencies, and improve execution.",
+      "icon": "Service-Icon-2.svg",
+      "thumbnail": "Service-Image-2.webp",
+      "banner": "Service-Large-Image-2.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Business Strategy & Planning",
+      "slug": "business-strategy-planning-2",
+      "summary": "Define a clear roadmap, align teams, and make smarter long-term decisions.",
+      "icon": "Service-Icon-1.svg",
+      "thumbnail": "Service-Image-1.webp",
+      "banner": "Service-Large-Image-1.webp",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Is Not a Document. It’s a Decision System."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many businesses operate on assumptions, short-term wins, or outdated plans.  That leads to misalignment, wasted effort, and slow growth.Forzio’s Business Strategy & Planning service gives you clarity, focus, and a practical roadmap — so every decision moves your business forward."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Is This Right for You?"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "This service is ideal if you:",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Feel unclear about your long-term direction"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Are growing but lack a structured strategy"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Struggle with prioritization and focus"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Want data-backed decisions instead of guesswork"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Need alignment across leadership and teams"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "If growth feels reactive instead of intentional — this is where it changes.",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "What’s Included in Business Strategy & Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Business & Market Analysis "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We evaluate your current position, competitors, market trends, and internal capabilities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Vision & Goal Definition"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Clarify where you’re going — and what success actually looks like."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategic Roadmap Creation "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A step-by-step plan with clear priorities, milestones, and timelines."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Resource & Risk Planning"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": " Identify gaps, optimize resource allocation, and reduce strategic risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Decision Frameworks "
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that help leaders make faster, smarter decisions."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Strategy Built Around Your Business, Not Templates"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "We don’t use one-size-fits-all frameworks. Every strategy is designed specifically for your goals, industry, and stage of growth. Our approach blends:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "unordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Strategic thinking"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Real-world business data"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Practical execution planning"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "The result? A strategy you can actually implement."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blogPosts": [
+    {
+      "title": "From leads to loyalty: Client retention tips",
+      "slug": "from-leads-to-loyalty-client-retention-tips",
+      "summary": null,
+      "thumbnail": "Blog-Image-7.webp",
+      "banner": "Blog-Banner-Image-7.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-06-25",
+      "readingTime": "04 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why strategy fails (and how to fix it)",
+      "slug": "why-strategy-fails-and-how-to-fix-it",
+      "summary": null,
+      "thumbnail": "Blog-Image-6.webp",
+      "banner": "Blog-Banner-Image-6.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-05-28",
+      "readingTime": "08 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What clients actually look for in a firm",
+      "slug": "what-clients-actually-look-for-in-a-firm",
+      "summary": null,
+      "thumbnail": "Blog-Image-5-(1).webp",
+      "banner": "Blog-Banner-Image-5.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-10-21",
+      "readingTime": "04 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Consulting isn’t advice it’s alignment",
+      "slug": "consulting-isnt-advice-its-alignment",
+      "summary": null,
+      "thumbnail": "Blog-Image-4.webp",
+      "banner": "Blog-Banner-Image-4.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-09-17",
+      "readingTime": "05 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5 Signs your team needs outside help",
+      "slug": "5-signs-your-team-needs-outside-help",
+      "summary": null,
+      "thumbnail": "Blog-Image-3.webp",
+      "banner": "Blog-Banner-Image-3.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-10-15",
+      "readingTime": "06 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The real ROI of business consulting",
+      "slug": "the-real-roi-of-business-consulting",
+      "summary": null,
+      "thumbnail": "Blog-Image-2.webp",
+      "banner": "Blog-Banner-Image-2.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-11-13",
+      "readingTime": "04 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How to turn discovery calls into loyal clients",
+      "slug": "how-to-turn-discovery-calls-into-loyal-clients",
+      "summary": "Consulting isn’t an expense it’s an investment. Here's what that return really lo",
+      "thumbnail": "Blog-Image-1.webp",
+      "banner": "Blog-Banner-Image-1.webp",
+      "authorName": "David Backham",
+      "publishDate": "2026-03-28",
+      "readingTime": "04 min",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "ROI goes beyond revenue"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When most people think about ROI, they look at short-term revenue increases. But the return on business consulting often shows up in more strategic ways, like improved efficiency, better decision-making, reduced risk, or even employee retention."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Clarity leads to smarter action"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "A good consultant brings clarity to complex problems. That clarity allows business leaders to move faster, avoid costly missteps, and align teams with less friction. Time saved = money saved."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Systems that scale"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Consultants often help design better systems, whether operational, financial, or digital. These systems don’t just solve today’s problem — they create long-term scalability. That’s recurring ROI, not just a one-time win."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "External perspective is priceless"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "When you're inside the business, it's hard to see the blind spots. A great consultant asks the right questions, challenges assumptions, and exposes gaps that internal teams may overlook. That outside perspective can prevent million-dollar mistakes."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "children": [
+            {
+              "type": "text",
+              "text": "Measurable Results (If You Track Them)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Many firms fail to track the right KPIs when working with consultants. But when measured correctly, ROI often includes:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "format": "ordered",
+          "children": [
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "20–50% gains in operational efficiency"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Shorter decision-making cycles"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Better team alignment"
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Reduced cost of rework"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

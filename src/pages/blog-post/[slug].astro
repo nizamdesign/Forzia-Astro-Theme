@@ -1,0 +1,89 @@
+---
+/** Blog post detail page, generated for every published Strapi blog post. */
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Cta from '../../components/shared/Cta.astro';
+import BlocksRenderer from '../../components/cms/BlocksRenderer.astro';
+import { getBlogPosts } from '../../lib/strapi';
+import { imageAttrs, mediaUrl } from '../../lib/media';
+import { formatDate } from '../../lib/utils';
+import type { BlogPost } from '../../types/strapi';
+
+export const getStaticPaths = (async () => {
+  const posts = await getBlogPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+const banner = imageAttrs(post.banner);
+const meta = [
+  { label: 'Author:', value: post.authorName },
+  { label: 'Published:', value: post.publishDate ? formatDate(post.publishDate) : '' },
+  { label: 'Reading Time:', value: post.readingTime ?? '' },
+];
+---
+
+<BaseLayout
+  title={post.title}
+  fullTitle
+  description={post.summary ?? undefined}
+  image={post.banner ? mediaUrl(post.banner.url) : undefined}
+  type="article"
+  wfPage="69b295d6840ca9f1ecbdd4d5"
+>
+  <section class="section-blog-detail-hero">
+    <div class="section-blog-details-bg-color">
+      <div class="w-layout-blockcontainer container-main w-container">
+        <div class="container-inner-sm-small">
+          <div class="blog-details-wrapper">
+            <div class="section-header-block max-width-60-rem">
+              <h1 heading-title-1="" class="section-header-wrapper title-animation text-color-white">
+                {post.title}
+              </h1>
+            </div>
+            <div page-load-4="" class="blog-details-image-wrap">
+              <img
+                src={banner.src}
+                loading="lazy"
+                alt={post.banner?.alternativeText || ''}
+                sizes="100vw"
+                srcset={banner.srcset}
+                class="blog-details-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-blog-details">
+    <div class="section-gap">
+      <div class="w-layout-blockcontainer container-main w-container">
+        <div class="container-inner-sm-small is-small">
+          <div class="blog-author-details">
+            <div list-scroll="" class="blog-author-grid">
+              {meta.map((item) => (
+                <div class="author-info">
+                  <div class="author-text">{item.label}</div>
+                  <div class:list={['author-info-text', { 'w-dyn-bind-empty': !item.value }]}>{item.value}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div class="blog-details-wrapper">
+            <div
+              list-scroll=""
+              class:list={['blog-details-text w-richtext', { 'w-dyn-bind-empty': !post.content?.length }]}
+            >
+              <BlocksRenderer blocks={post.content} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Cta />
+</BaseLayout>

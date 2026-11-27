@@ -1,0 +1,35 @@
+---
+import config from '../../config/config.json';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description = config.site.description,
+  image = config.site.ogImage,
+  type = 'website',
+  noindex = false,
+} = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const imageUrl = new URL(image, Astro.site).toString();
+---
+
+<title>{title}</title>
+<meta content={description} name="description" />
+<meta content={title} property="og:title" />
+<meta content={description} property="og:description" />
+<meta content={imageUrl} property="og:image" />
+<meta content={title} name="twitter:title" />
+<meta content={description} name="twitter:description" />
+<meta content={imageUrl} name="twitter:image" />
+<meta property="og:type" content={type} />
+<meta property="og:url" content={canonical} />
+<meta content="summary_large_image" name="twitter:card" />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex" />}

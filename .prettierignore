@@ -1,0 +1,10 @@
+dist
+.astro
+node_modules
+package-lock.json
+strapi
+public
+# Original template stylesheets are kept verbatim
+src/styles
+# Whitespace inside the <pre> code sample is significant
+src/components/sections/instruction/Content.astro

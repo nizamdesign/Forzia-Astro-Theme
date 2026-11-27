@@ -1,0 +1,74 @@
+---
+/** Home Two "Built on Four Strategic Pillars" section. The layout supports six services (positions is-01 … is-06). */
+import { getServices } from '../../../lib/strapi';
+import ServiceAccordionItem from '../../cms/ServiceAccordionItem.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+
+const services = (await getServices()).slice(0, 6);
+---
+
+<section class="section-service-two">
+  <div class="section-gap">
+    <div class="section-service-bg-color">
+      <div class="w-layout-blockcontainer container-main w-container">
+        <div class="service-wrapper-two">
+          <div class="section-header-wrapper flex-space-between">
+            <div class="section-header-block text-align-left max-width-35-rem">
+              <div page-scroll-0="" class="section-subtitle-block">
+                <div data-wf--section-subtitle-block--variant="base" class="section-subtitle-block">
+                  <div class="section-subtitle-point"></div>
+                  <div class="section-subtitle-text">About us</div>
+                </div>
+              </div>
+              <div class="section-header-wrapper gap-top max-width-38-rem">
+                <h2 heading-title-2="" class="service-header-title title-animation">
+                  Built on Four Strategic Pillars
+                </h2>
+              </div>
+            </div>
+            <div class="service-details-wrapper">
+              <div page-scroll-4="" class="section-subtitle-block">
+                <p class="section-summery">
+                  Our consulting framework aligns vision, systems, and leadership, so your business grows with clarity
+                  and control.
+                </p>
+              </div>
+              <div page-scroll-6="" class="service-button-wrapper">
+                <a
+                  data-wf-component-id="8e6088a0-8286-b6e5-de72-239c201d170c"
+                  data-wf-variant-state="base"
+                  href="#"
+                  class="secondary-button w-inline-block"
+                >
+                  <div class="secondary-button-inner">
+                    <div class="secondary-button-text">
+                      <div class="button-text is-01">More about us</div>
+                      <div class="button-text is-02">More about us</div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="service-content-wrapper">
+            <div list-scroll="" class="service-content-block-two">
+              {services.length ? (
+                services.map((service, i) => (
+                  <div class="service-collection-list-wrapper-two w-dyn-list">
+                    <div role="list" class="service-collection-list-wrap w-dyn-items">
+                      <ServiceAccordionItem service={service} position={i + 1} />
+                    </div>
+                  </div>
+                ))
+              ) : (
+                <div class="service-collection-list-wrapper-two w-dyn-list">
+                  <EmptyState />
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

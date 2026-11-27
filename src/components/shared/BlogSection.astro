@@ -1,0 +1,114 @@
+---
+/**
+ * "Our Blogs" section (Home Two and About). Like the original template, it skips the
+ * newest post (featured on the Blog page) and shows the next three.
+ */
+import { getBlogPosts } from '../../lib/strapi';
+import BlogCard from '../cms/BlogCard.astro';
+import EmptyState from '../cms/EmptyState.astro';
+
+const posts = (await getBlogPosts()).slice(1, 4);
+---
+
+<section data-wf-component-id="a02184b6-890a-5f00-1a9a-f505d3aefdcf" data-wf-variant-state="base" class="section-blog">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="blog-contant-wrapper">
+        <div class="section-header-block flex-virtical-center">
+          <div page-scroll-0="" class="section-subtitle-block">
+            <div data-wf--section-subtitle-block--variant="base" class="section-subtitle-block">
+              <div class="section-subtitle-point"></div>
+              <div class="section-subtitle-text">Our Blogs</div>
+            </div>
+          </div>
+          <div class="section-header-wrapper gap-top max-width-43-rem">
+            <h2 heading-title-2="" class="heading-style-h2 title-animation">
+              Insights that drive  smarter decisions
+            </h2>
+          </div>
+        </div>
+        <div class="blog-cards-content is-desktop">
+          <div class="blog-collection-list-wrapper w-dyn-list">
+            {posts.length ? (
+              <div role="list" class="blog-collection-list w-dyn-items">
+                {posts.map((post) => (
+                  <BlogCard post={post} />
+                ))}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+        <div class="blog-cards-content is-mobile">
+          <div
+            data-delay="4000"
+            data-animation="slide"
+            class="slider-block w-slider"
+            data-autoplay="false"
+            data-easing="ease"
+            data-hide-arrows="false"
+            data-disable-swipe="false"
+            data-autoplay-limit="0"
+            data-nav-spacing="3"
+            data-duration="500"
+            data-infinite="true"
+          >
+            <div class="slider-mask w-slider-mask">
+              {posts.map((post) => (
+                <div class="slider w-slide">
+                  <div class="blog-collection-list-wrapper w-dyn-list">
+                    <div role="list" class="blog-collection-list w-dyn-items">
+                      <BlogCard post={post} />
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div class="slider-arrow is-left w-slider-arrow-left">
+              <div class="slider-arrow-icon w-embed">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 11.9998H4"
+                    stroke="#1A1313"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <path
+                    d="M15.0001 17C15.0001 17 20 13.3176 20 12C20 10.6824 15 7 15 7"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="slider-arrow is-right w-slider-arrow-right">
+              <div class="slider-arrow-icon w-embed">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 11.9998H4"
+                    stroke="#1A1313"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <path
+                    d="M15.0001 17C15.0001 17 20 13.3176 20 12C20 10.6824 15 7 15 7"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="slide-nav w-slider-nav w-round w-num"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

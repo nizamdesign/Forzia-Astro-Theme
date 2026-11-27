@@ -1,0 +1,19 @@
+---
+/** "Learn more" arrow used by service cards. */
+interface Props {
+  variant?: 'card' | 'v2';
+}
+const { variant = 'card' } = Astro.props;
+const start = variant === 'v2' ? 'M20.0001 12H4.00012' : 'M20 12H4';
+---
+
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d={start} stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path
+    d="M15.0003 17C15.0003 17 20.0002 13.3176 20.0002 12C20.0002 10.6824 15.0002 7 15.0002 7"
+    stroke="currentColor"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  ></path>
+</svg>

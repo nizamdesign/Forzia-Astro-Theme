@@ -1,0 +1,76 @@
+{
+  "_comment": "Links starting with '@service:N' or '@blog-post:N' resolve to the Nth item (0 = newest) from Strapi and fall back to the listing page when it does not exist.",
+  "main": [
+    {
+      "type": "dropdown",
+      "label": "Home",
+      "items": [
+        { "label": "Home One", "href": "/" },
+        { "label": "Home Two", "href": "/home-two" }
+      ]
+    },
+    { "type": "link", "label": "About", "href": "/about" },
+    { "type": "link", "label": "Service", "href": "/services" },
+    {
+      "type": "mega",
+      "label": "Pages",
+      "columns": [
+        {
+          "title": "Pages",
+          "groups": [
+            [
+              { "label": "About", "href": "/about" },
+              { "label": "Service", "href": "/services" },
+              { "label": "Blogs", "href": "/blog" },
+              { "label": "Contact", "href": "/contact" }
+            ]
+          ]
+        },
+        {
+          "title": "Details",
+          "groups": [
+            [{ "label": "Service Details", "href": "@service:0" }],
+            [{ "label": "Blog Details", "href": "@blog-post:0" }]
+          ]
+        },
+        {
+          "title": "Utility",
+          "groups": [
+            [{ "label": "Style guide", "href": "/style-guide" }],
+            [{ "label": "Licenses", "href": "/licenses" }],
+            [{ "label": "Changelog", "href": "/changelog" }],
+            [
+              { "label": "401 Page", "href": "/401" },
+              { "label": "404 Page", "href": "/404" }
+            ]
+          ]
+        }
+      ]
+    },
+    { "type": "link", "label": "Blogs", "href": "/blog" }
+  ],
+  "button": { "label": "Get started", "href": "/contact" },
+  "footer": {
+    "columns": [
+      [
+        { "label": "Home V1", "href": "/" },
+        { "label": "Home V2", "href": "/home-two" },
+        { "label": "About me", "href": "/about" },
+        { "label": "Service", "href": "/services" }
+      ],
+      [
+        { "label": "Blogs", "href": "/blog" },
+        { "label": "Contact", "href": "/contact" },
+        { "label": "Blog Details", "href": "@blog-post:1" },
+        { "label": "Service Details", "href": "@service:0" },
+        { "label": "404", "href": "/404" },
+        { "label": "401", "href": "/401" }
+      ]
+    ],
+    "utility": [
+      { "label": "Style guide", "href": "/style-guide" },
+      { "label": "Changelog", "href": "/changelog" },
+      { "label": "Licenses", "href": "/licenses" }
+    ]
+  }
+}

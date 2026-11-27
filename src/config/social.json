@@ -1,0 +1,9 @@
+{
+  "title": "Social media",
+  "links": [
+    { "name": "x", "label": "X (Twitter)", "href": "https://x.com/" },
+    { "name": "facebook", "label": "Facebook", "href": "https://fb.com/" },
+    { "name": "instagram", "label": "Instagram", "href": "https://www.instagram.com/" },
+    { "name": "linkedin", "label": "LinkedIn", "href": "#" }
+  ]
+}

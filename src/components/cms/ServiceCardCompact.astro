@@ -1,0 +1,58 @@
+---
+/** Compact service card (Services page grid and mobile slider). */
+import type { Service } from '../../types/strapi';
+import { imageAttrs } from '../../lib/media';
+import { serviceUrl } from '../../lib/strapi';
+import ArrowIcon from './ArrowIcon.astro';
+
+interface Props {
+  service: Service;
+}
+const { service } = Astro.props;
+const href = serviceUrl(service.slug);
+const icon = imageAttrs(service.icon);
+const image = imageAttrs(service.thumbnail);
+---
+
+<div page-scroll-2="" role="listitem" class="service-cms-item w-dyn-item">
+  <div class="service-card-wrap">
+    <div class="service-grid">
+      <div class="service-icon-block">
+        <img
+          src={icon.src}
+          loading="lazy"
+          alt={service.icon?.alternativeText || 'Service Icon'}
+          class="service-icon-wrap"
+        />
+      </div>
+      <div class="service-content-block">
+        <div class="service-content-block">
+          <a aria-label="Service Card Image Link" href={href} class="service-card-image-link w-inline-block">
+            <img
+              src={image.src}
+              loading="lazy"
+              alt={service.thumbnail?.alternativeText || 'Service Card Image'}
+              sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px"
+              srcset={image.srcset}
+              class="service-card-image"
+            />
+          </a>
+          <div class="service-details-wrap">
+            <a aria-label="Service Card Text Link" href={href} class="service-card-text-link w-inline-block">
+              <h3 class="service-card-title is-small">{service.title}</h3>
+            </a>
+            <p class="service-card-details is-small">{service.summary}</p>
+          </div>
+          <div class="service-link-wrap">
+            <a aria-label="Service Link" href={href} class="service-link w-inline-block">
+              <div class="service-link-text">Learn more</div>
+              <div class="service-card-arrow w-embed">
+                <ArrowIcon />
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

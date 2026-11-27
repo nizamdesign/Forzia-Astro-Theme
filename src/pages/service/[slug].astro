@@ -1,0 +1,72 @@
+---
+/** Service detail page, generated for every published Strapi service. */
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Cta from '../../components/shared/Cta.astro';
+import BlocksRenderer from '../../components/cms/BlocksRenderer.astro';
+import { getServices } from '../../lib/strapi';
+import { imageAttrs, mediaUrl } from '../../lib/media';
+import type { Service } from '../../types/strapi';
+
+export const getStaticPaths = (async () => {
+  const services = await getServices();
+  return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  service: Service;
+}
+const { service } = Astro.props;
+const banner = imageAttrs(service.banner);
+---
+
+<BaseLayout
+  title={service.title}
+  fullTitle
+  description={service.summary}
+  image={service.banner ? mediaUrl(service.banner.url) : undefined}
+  wfPage="69b1cfda126689ca11cdbfdb"
+>
+  <section class="section-service-details-hero">
+    <div class="service-details-bg-color">
+      <div class="w-layout-blockcontainer container-main w-container">
+        <div class="container-inner-sm-small">
+          <div class="service-details-block">
+            <div class="section-header-block text-align-left">
+              <h1 heading-title-1="" class="headign-style-1 title-animation">
+                {service.title}
+              </h1>
+            </div>
+            <div page-load-4="" class="service-details-image-wrap">
+              <img
+                src={banner.src}
+                loading="lazy"
+                alt={service.banner?.alternativeText || ''}
+                sizes="100vw"
+                srcset={banner.srcset}
+                class="service-details-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section-service-details">
+    <div class="section-gap">
+      <div class="w-layout-blockcontainer container-main w-container">
+        <div class="container-inner-sm-small">
+          <div class="service-details-block">
+            <div
+              list-scroll=""
+              class:list={['service-rich-text w-richtext', { 'w-dyn-bind-empty': !service.content?.length }]}
+            >
+              <BlocksRenderer blocks={service.content} />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <Cta />
+</BaseLayout>

@@ -1,0 +1,62 @@
+---
+/** Home One "What We Do" section. Services come from Strapi. */
+import { getServices } from '../../../lib/strapi';
+import ServiceCard from '../../cms/ServiceCard.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+
+const services = await getServices();
+---
+
+<section class="section-service">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-main container-type w-container">
+      <div class="service-wrapper">
+        <div class="service-header-block">
+          <div class="section-header-block text-align-left max-width-49-rem">
+            <div page-scroll-0="" class="section-subtitle-block">
+              <div data-wf--section-subtitle-block--variant="base" class="section-subtitle-block">
+                <div class="section-subtitle-point"></div>
+                <div class="section-subtitle-text">What We Do</div>
+              </div>
+            </div>
+            <div class="section-header-wrapper gap-top">
+              <h2 heading-title-2="" class="heading-style-h2 about-us title-animation">
+                Tailored solutions, measurable impact
+              </h2>
+            </div>
+          </div>
+          <div page-scroll-4="" class="service-button">
+            <a
+              data-wf-component-id="8e6088a0-8286-b6e5-de72-239c201d170c"
+              data-wf-variant-state="base"
+              href="/services"
+              class="secondary-button w-inline-block"
+            >
+              <div class="secondary-button-inner">
+                <div class="secondary-button-text">
+                  <div class="button-text is-01">View all service</div>
+                  <div class="button-text is-02">View all service</div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div page-scroll-6="" class="service-card-block">
+          <div class="service-sticky-block">
+            <div class="service-collection-list-wrapper w-dyn-list">
+              {services.length ? (
+                <div role="list" class="service-collection-list w-dyn-items">
+                  {services.map((service) => (
+                    <ServiceCard service={service} />
+                  ))}
+                </div>
+              ) : (
+                <EmptyState />
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

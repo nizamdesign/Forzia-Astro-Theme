@@ -1,0 +1,42 @@
+---
+/**
+ * Blog card. `variant="section"` is the "Our Blogs" section (Home Two, About);
+ * `variant="list"` is the Blog page grid.
+ */
+import type { BlogPost } from '../../types/strapi';
+import { imageAttrs } from '../../lib/media';
+import { blogPostUrl } from '../../lib/strapi';
+
+interface Props {
+  post: BlogPost;
+  variant?: 'section' | 'list';
+}
+const { post, variant = 'section' } = Astro.props;
+const href = blogPostUrl(post.slug);
+const image = imageAttrs(post.thumbnail);
+const isList = variant === 'list';
+const scrollAttr = isList ? { 'page-scroll-2': '' } : { 'page-scroll-4': '' };
+---
+
+<div {...scrollAttr} role="listitem" class={isList ? 'blog-cms-item w-dyn-item' : 'blog-collection-item w-dyn-item'}>
+  <div class="blog-card">
+    <div class="blog-card-content">
+      <a href={href} class="blog-card-image-block w-inline-block">
+        <img
+          loading="lazy"
+          src={image.src}
+          alt={post.thumbnail?.alternativeText || 'Blog Card Image'}
+          sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px"
+          srcset={image.srcset}
+          class={isList ? 'blog-card-image-two' : 'blog-card-image'}
+        />
+        <div class="blog-button-block">
+          <div class="body-text">View</div>
+        </div>
+      </a>
+      <a aria-label={isList ? 'Blog Text Content' : undefined} href={href} class="blog-text-content w-inline-block">
+        <div class="blog-card-text">{post.title}</div>
+      </a>
+    </div>
+  </div>
+</div>

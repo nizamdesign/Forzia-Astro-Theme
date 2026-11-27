@@ -1,0 +1,182 @@
+---
+// contact page: section-contact-hero section with the contact form.
+// The form posts to PUBLIC_FORM_ENDPOINT (Formspree, Basin, Getform, your own API…) and
+// uses the original success / error states.
+
+import { PUBLIC_FORM_ENDPOINT } from 'astro:env/client';
+import config from '../../../config/config.json';
+
+// An explicit action keeps the interactions script from posting this form to a hosted-form API,
+// and lets the form work without JavaScript when an endpoint is configured.
+const formAction = PUBLIC_FORM_ENDPOINT || '#';
+---
+
+<section class="section-contact-hero">
+  <div class="section-contact-bg-color">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="contact-wrapper">
+        <div class="section-header-block flex-virtical-left max-width-29-rem">
+          <div page-load-0="" class="section-subtitle-block">
+            <div data-wf--section-subtitle-block--variant="variant-2" class="section-subtitle-block">
+              <div class="section-subtitle-point w-variant-a8fb1611-b731-51cd-e12b-70501fa17a82"></div>
+              <div class="section-subtitle-text w-variant-a8fb1611-b731-51cd-e12b-70501fa17a82">Contact us</div>
+            </div>
+          </div>
+          <div class="section-header-wrapper text-aligh-left gap-both">
+            <h1 heading-title-1="" class="headign-style-1 title-animation">
+              Let’s start something smart
+            </h1>
+          </div>
+          <div page-load-4="" class="section-summery-block text-align-left">
+            <p class="section-summery is-color-white">
+              Fill out the form below and our team will get back to you within 24 hours.
+            </p>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <div page-load-6="" class="contact-form-content-block">
+            <div class="contact-form-header">
+              <div class="contact-form-title">Fill out the form</div>
+              <p class="contact-form-sub-title">
+                Have a project, idea, or just want to say hello? We’d love to hear from you. Reach out and let’s create
+                something impactful.
+              </p>
+            </div>
+            <div class="contact-form-block w-form">
+              <form
+                id="email-form"
+                name="email-form"
+                data-name="Email Form"
+                action={formAction}
+                method="post"
+                class="contact-form-content"
+                data-wf-page-id="69b4d951c04b750d544e21e1"
+                data-wf-element-id="715980f2-a629-69f2-3d3a-d157c0827b43"
+              >
+                <div class="contact-text-field-block">
+                  <label for="name" class="text-field-label">
+                    Your name
+                  </label>
+                  <input
+                    class="contact-text-field w-input"
+                    maxlength="256"
+                    name="name"
+                    data-name="Name"
+                    placeholder="Your full name"
+                    type="text"
+                    id="name"
+                    required=""
+                  />
+                </div>
+                <div class="contact-text-field-block">
+                  <label for="Email" class="text-field-label">
+                    Your email
+                  </label>
+                  <input
+                    class="contact-text-field w-input"
+                    maxlength="256"
+                    name="Email"
+                    data-name="Email"
+                    placeholder="Write your email"
+                    type="email"
+                    id="Email"
+                    required=""
+                  />
+                </div>
+                <div class="contact-text-field-block">
+                  <label for="Phone" class="text-field-label">
+                    Your phone
+                  </label>
+                  <input
+                    class="contact-text-field w-input"
+                    maxlength="256"
+                    name="Phone"
+                    data-name="Phone"
+                    placeholder="Your phone number"
+                    type="tel"
+                    id="Phone"
+                    required=""
+                  />
+                </div>
+                <div class="contact-text-field-block">
+                  <label for="Text-Field" class="text-field-label">
+                    Message
+                  </label>
+                  <textarea
+                    placeholder="White your message"
+                    maxlength="5000"
+                    id="Text-Field"
+                    name="Text-Field"
+                    data-name="Text Field"
+                    class="contact-text-field is-text-field w-input"
+                  ></textarea>
+                </div>
+                <div class="contact-form-button-wrap">
+                  <input
+                    type="submit"
+                    data-wait="Please wait..."
+                    class="contact-form-button w-button"
+                    value="Let’s talk"
+                  />
+                </div>
+              </form>
+              <div class="success-message w-form-done">
+                <div>{config.contact.formSuccessMessage}</div>
+              </div>
+              <div class="error-message w-form-fail">
+                <div>{config.contact.formErrorMessage}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { PUBLIC_FORM_ENDPOINT } from 'astro:env/client';
+
+  document.querySelectorAll<HTMLFormElement>('.contact-form-block form').forEach((form) => {
+    const block = form.closest('.w-form');
+    const done = block?.querySelector<HTMLElement>('.w-form-done');
+    const fail = block?.querySelector<HTMLElement>('.w-form-fail');
+    const button = form.querySelector<HTMLInputElement>('input[type="submit"]');
+
+    form.addEventListener('submit', async (event) => {
+      // Handle the submission here instead of the interactions script's built-in form handler.
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      if (fail) fail.style.display = 'none';
+      if (!PUBLIC_FORM_ENDPOINT) {
+        console.warn('[contact form] Set PUBLIC_FORM_ENDPOINT in .env to receive submissions.');
+        if (fail) fail.style.display = 'block';
+        return;
+      }
+      const label = button?.value;
+      if (button) {
+        button.value = button.dataset.wait || label || '';
+        button.disabled = true;
+      }
+      try {
+        const response = await fetch(PUBLIC_FORM_ENDPOINT, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' },
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        form.reset();
+        form.style.display = 'none';
+        if (done) done.style.display = 'block';
+      } catch (error) {
+        console.error('[contact form]', error);
+        if (fail) fail.style.display = 'block';
+      } finally {
+        if (button) {
+          button.value = label || '';
+          button.disabled = false;
+        }
+      }
+    });
+  });
+</script>

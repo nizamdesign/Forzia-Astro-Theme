@@ -1,0 +1,73 @@
+---
+/**
+ * Expandable service row (Home Two "Built on Four Strategic Pillars").
+ * `position` (1-6) drives the `is-0N` classes the hover/expand interactions target.
+ */
+import type { Service } from '../../types/strapi';
+import { imageAttrs } from '../../lib/media';
+import { serviceUrl } from '../../lib/strapi';
+import ArrowIcon from './ArrowIcon.astro';
+
+interface Props {
+  service: Service;
+  position: number;
+}
+const { service, position } = Astro.props;
+const n = `is-${String(position).padStart(2, '0')}`;
+const href = serviceUrl(service.slug);
+const icon = imageAttrs(service.icon);
+const image = imageAttrs(service.thumbnail);
+---
+
+<div role="listitem" class="service-collection-item is-max-width-auto w-dyn-item">
+  <div class={`service-dropdown ${n}`}>
+    <div class="service-tab-top-content is-02">
+      <div class="service-icon-block-v2">
+        <img src={icon.src} loading="lazy" alt={service.icon?.alternativeText || ''} class="service-icon" />
+        <div class="service-title-wrap">
+          <h3 class="service-title">{service.title}</h3>
+        </div>
+      </div>
+      <div class={`service-arrow-icon-wrap ${n}`}>
+        <div class="service-arrow-icon w-embed">
+          <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M15.3914 8.322L1.25 8.32129M8.32182 15.3916L8.32107 1.25022"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></path>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class={`service-content-bottom ${n}`}>
+      <div class="service-content-inner">
+        <div class="service-sub-text">
+          <p class="service-details">{service.summary}</p>
+        </div>
+        <div class="service-image-wrapper">
+          <a href={href} class="service-link w-inline-block">
+            <div class="service-link-text-v2">Learn more</div>
+            <div class="service-arrow-i w-embed">
+              <ArrowIcon variant="v2" />
+            </div>
+          </a>
+          <div class="service-image-wrap">
+            <a href={href} class="service-image-link w-inline-block">
+              <img
+                src={image.src}
+                loading="lazy"
+                alt={service.thumbnail?.alternativeText || 'Service Image '}
+                sizes="(max-width: 767px) 100vw, (max-width: 991px) 727px, 939px"
+                srcset={image.srcset}
+                class="service-image image-hover-scale"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,111 @@
+---
+/** Services page "Our all services": grid on desktop, one service per slide on mobile. */
+import { getServices } from '../../../lib/strapi';
+import ServiceCardCompact from '../../cms/ServiceCardCompact.astro';
+import EmptyState from '../../cms/EmptyState.astro';
+
+const services = await getServices();
+---
+
+<section class="section-cms-service">
+  <div class="section-gap">
+    <div class="w-layout-blockcontainer container-main w-container">
+      <div class="service-content-wrap">
+        <div class="section-header-block flex-virtical-center">
+          <div page-scroll-0="" class="section-subtitle">
+            <div data-wf--section-subtitle-block--variant="base" class="section-subtitle-block">
+              <div class="section-subtitle-point"></div>
+              <div class="section-subtitle-text">Our service</div>
+            </div>
+          </div>
+          <div class="section-header-wrapper">
+            <h2 heading-title-2="" class="heading-style-h2 title-animation">
+              Our all services
+            </h2>
+          </div>
+        </div>
+        <div class="service-cms-wrapper is-desktop">
+          <div class="service-cms-list-wrapper w-dyn-list">
+            {services.length ? (
+              <div role="list" class="service-cms-list w-dyn-items">
+                {services.map((service) => (
+                  <ServiceCardCompact service={service} />
+                ))}
+              </div>
+            ) : (
+              <EmptyState />
+            )}
+          </div>
+        </div>
+        <div class="service-cms-wrapper is-mobile">
+          <div
+            data-delay="4000"
+            data-animation="slide"
+            class="slider-block w-slider"
+            data-autoplay="false"
+            data-easing="ease"
+            data-hide-arrows="false"
+            data-disable-swipe="false"
+            data-autoplay-limit="0"
+            data-nav-spacing="3"
+            data-duration="500"
+            data-infinite="true"
+          >
+            <div class="slider-mask w-slider-mask">
+              {services.map((service) => (
+                <div class="slider w-slide">
+                  <div class="service-cms-list-wrapper w-dyn-list">
+                    <div role="list" class="service-cms-list w-dyn-items">
+                      <ServiceCardCompact service={service} />
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div class="slider-arrow is-left w-slider-arrow-left">
+              <div class="slider-arrow-icon w-embed">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 11.9998H4"
+                    stroke="#1A1313"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <path
+                    d="M15.0001 17C15.0001 17 20 13.3176 20 12C20 10.6824 15 7 15 7"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="slider-arrow is-right w-slider-arrow-right">
+              <div class="slider-arrow-icon w-embed">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 11.9998H4"
+                    stroke="#1A1313"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                  <path
+                    d="M15.0001 17C15.0001 17 20 13.3176 20 12C20 10.6824 15 7 15 7"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <div class="slide-nav w-slider-nav w-round w-num"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

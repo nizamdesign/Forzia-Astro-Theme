@@ -1,0 +1,20 @@
+{
+  "site": {
+    "name": "Forzia",
+    "title": "Forzia - Astro Website Template",
+    "titleSeparator": " | ",
+    "description": "Forzia is a modern Business Consulting Astro template for agencies, consultants, and startups with clean design and conversion-focused layouts.",
+    "ogImage": "/images/open-graph-image-3.webp",
+    "lang": "en"
+  },
+  "contact": {
+    "phone": "5465463123",
+    "formSuccessMessage": "Thank you! Your submission has been received!",
+    "formErrorMessage": "Oops! Something went wrong while submitting the form."
+  },
+  "footer": {
+    "copyright": "© 2026 - Developed by",
+    "developer": { "label": "Glimix Studio", "href": "https://glimix.studio/" },
+    "poweredBy": { "label": "Astro", "href": "https://astro.build/" }
+  }
+}

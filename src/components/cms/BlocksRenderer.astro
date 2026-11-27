@@ -1,0 +1,64 @@
+---
+/**
+ * Renders Strapi "Blocks" rich text to plain HTML elements so the theme's
+ * `.w-richtext` styles apply exactly as they did to the original rich text.
+ */
+import type { BlockNode, InlineNode, ListItemNode } from '../../types/strapi';
+import { mediaUrl } from '../../lib/media';
+
+interface Props {
+  blocks?: (BlockNode | ListItemNode)[] | null;
+}
+
+const { blocks = [] } = Astro.props;
+
+const escape = (value: string) =>
+  value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+function inline(nodes: InlineNode[]): string {
+  return nodes
+    .map((node) => {
+      if (node.type === 'link') {
+        const external = /^https?:\/\//.test(node.url);
+        return `<a href="${escape(node.url)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${inline(node.children)}</a>`;
+      }
+      let html = escape(node.text).replace(/\n/g, '<br>');
+      if (node.code) html = `<code>${html}</code>`;
+      if (node.strikethrough) html = `<s>${html}</s>`;
+      if (node.underline) html = `<u>${html}</u>`;
+      if (node.italic) html = `<em>${html}</em>`;
+      if (node.bold) html = `<strong>${html}</strong>`;
+      return html;
+    })
+    .join('');
+}
+
+function block(node: BlockNode | ListItemNode): string {
+  switch (node.type) {
+    case 'paragraph':
+      return `<p>${inline(node.children)}</p>`;
+    case 'heading':
+      return `<h${node.level}>${inline(node.children)}</h${node.level}>`;
+    case 'list': {
+      const tag = node.format === 'ordered' ? 'ol' : 'ul';
+      return `<${tag}>${node.children.map(block).join('')}</${tag}>`;
+    }
+    case 'list-item':
+      return `<li>${inline(node.children)}</li>`;
+    case 'quote':
+      return `<blockquote>${inline(node.children)}</blockquote>`;
+    case 'code':
+      return `<pre><code>${inline(node.children)}</code></pre>`;
+    case 'image':
+      return `<figure><img src="${escape(mediaUrl(node.image.url))}" alt="${escape(node.image.alternativeText ?? '')}" loading="lazy"${
+        node.image.width ? ` width="${node.image.width}" height="${node.image.height}"` : ''
+      }></figure>`;
+    default:
+      return '';
+  }
+}
+
+const html = (blocks ?? []).map(block).join('');
+---
+
+<Fragment set:html={html} />
